@@ -142,7 +142,7 @@
     <string name="log_level">Уровень логов</string>
     <string name="ipv6">IPv6</string>
     <string name="hosts">Hosts</string>
-    <string name="_new">Новый</string>
+    <string name="_new">View Plan</string>
     <string name="value">Значение</string>
 
     <string name="strategy">Стратегия</string>

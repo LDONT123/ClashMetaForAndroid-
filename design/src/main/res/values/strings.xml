@@ -154,7 +154,7 @@
     <string name="allow_private_network">External Controller Allow Private Network</string>
     <string name="secret">Secret</string>
     <string name="hosts">Hosts</string>
-    <string name="_new">New</string>
+    <string name="_new">查看套餐</string>
     <string name="value">Value</string>
 
     <string name="strategy">Strategy</string>

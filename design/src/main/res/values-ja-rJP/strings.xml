@@ -117,7 +117,7 @@
     <string name="log_level">ログレベル</string>
     <string name="ipv6">IPv6</string>
     <string name="hosts">ホスト</string>
-    <string name="_new">新規</string>
+    <string name="_new">View Plan</string>
     <string name="value">値</string>
     <string name="strategy">ポリシー</string>
     <string name="listen">リッスン</string>
